@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17182b"><meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private contact inbox for Akash PP.">
+  <title>Private Inbox — Akash PP</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-config.js" defer></script>
+  <script src="js/navigation.js" defer></script><script src="js/script.js" defer></script><script src="js/inbox.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header inbox-header" id="top"><nav class="nav shell" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Akash PP home"><span class="brand-symbol" aria-hidden="true"><span>AK</span><i></i></span><span>AKASH PP</span></a>
+    <a class="nav-cta" href="index.html" aria-label="Back to portfolio">Portfolio <span aria-hidden="true">↗</span></a>
+  </nav></header>
+  <main id="main"><section class="section section-pad inbox-section"><div class="shell">
+    <div class="section-top"><p class="section-kicker">PRIVATE AREA / 01</p><span class="section-note">Owner access only</span></div>
+    <section class="inbox-panel" aria-labelledby="inboxTitle">
+      <h1 class="inbox-title" id="inboxTitle">Your contact<br><span class="headline-accent">inbox.</span></h1>
+      <p class="inbox-subtitle">Sign in with the owner account to view messages sent through your portfolio.</p>
+      <form class="inbox-form" id="inboxLoginForm">
+        <label>Email address<input name="email" type="email" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button button-dark" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="inbox-status" id="inboxStatus" role="status" aria-live="polite"></p>
+      <section id="inboxContent" hidden aria-labelledby="messagesTitle">
+        <div class="inbox-toolbar"><h2 id="messagesTitle">Recent messages</h2><button class="button button-text" id="inboxSignOut" type="button">Sign out</button></div>
+        <div class="inbox-list" id="submissionList"></div>
+      </section>
+    </section>
+  </div></section></main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-symbol" aria-hidden="true"><span>AK</span><i></i></span><span>AKASH PP</span></a><p>Private owner inbox.</p><div class="footer-right"><span>© <span id="currentYear">2026</span> Akash PP</span><a href="#top">Back to top ↑</a></div></div></footer>
+</body>
+</html>
